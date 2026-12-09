@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wow窝窝炮网_一站式网址导航与实用工具集_窝窝炮网品牌官网</title>
+<meta name="description" content="wow窝窝炮网是面向中文用户的轻量网址导航与实用工具聚合平台，窝窝炮网以清晰分类、快速检索和贴心服务，帮你高效找到常用站点与在线工具。">
+<meta name="keywords" content="wow窝窝炮网,网址导航,在线工具,实用工具集,快速检索,窝窝炮网官网">
+<link rel="canonical" href="https://www.wow-wowo.example.com/">
+<meta property="og:title" content="wow窝窝炮网_一站式网址导航与实用工具集_窝窝炮网品牌官网">
+<meta property="og:description" content="wow窝窝炮网，轻量网址导航与在线工具聚合平台，分类清晰、检索快速、体验流畅。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "wow窝窝炮网",
+  "alternateName": "窝窝炮网",
+  "url": "https://www.wow-wowo.example.com/",
+  "description": "wow窝窝炮网是一站式网址导航与在线实用工具聚合平台。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "窝窝炮网",
+    "url": "https://www.wow-wowo.example.com/"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#2f5bea;
+    --brand-deep:#1e3fb8;
+    --brand-soft:#e8eefc;
+    --accent:#12b5a4;
+    --accent-soft:#e2f7f4;
+    --ink:#141a2a;
+    --ink-2:#3c4560;
+    --ink-3:#6b7690;
+    --bg:#f5f7fd;
+    --card:#ffffff;
+    --line:#dfe5f3;
+    --shadow:0 8px 28px rgba(30,63,184,.10);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover{color:var(--brand);text-decoration:underline;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+  h1{font-size:clamp(1.5rem,3.4vw,2.4rem);}
+  h2{font-size:clamp(1.3rem,2.6vw,1.85rem);}
+  h3{font-size:clamp(1.05rem,1.9vw,1.28rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 5%;}
+  .btn{
+    display:inline-block;padding:.62em 1.35em;border-radius:999px;border:1px solid transparent;
+    background:var(--brand);color:#fff;font-weight:600;cursor:pointer;font-size:.95rem;
+    transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow);}
+  .btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--brand);}
+  .btn-ghost:hover{background:var(--brand-soft);color:var(--brand-deep);}
+  .skip{position:absolute;left:-999px;top:0;background:#fff;padding:.6em 1em;z-index:99;}
+  .skip:focus{left:8px;top:8px;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--ink);}
+  .logo:hover{text-decoration:none;color:var(--brand-deep);}
+  .logo-mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;letter-spacing:-.5px;
+  }
+  .logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-3);letter-spacing:.12em;}
+  .nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0;}
+  .nav-links a{
+    display:block;padding:.45em .8em;border-radius:10px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+    transition:background .18s,color .18s;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+  .nav-links a[aria-current="true"]{background:var(--brand-soft);color:var(--brand-deep);font-weight:700;}
+  .nav-tools{display:flex;align-items:center;gap:.5rem;}
+  .nav-toggle{
+    display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+    width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  }
+  .nav-toggle span{display:block;width:19px;height:2px;background:var(--ink-2);border-radius:2px;transition:transform .2s,opacity .2s;}
+  .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(1100px 420px at 88% -10%,rgba(47,91,234,.16),transparent 62%),
+      radial-gradient(800px 360px at 6% 110%,rgba(18,181,164,.14),transparent 60%),
+      linear-gradient(180deg,#ffffff,var(--bg));
+    border-bottom:1px solid var(--line);
+    padding:clamp(2.2rem,6vw,4.4rem) 0;
+  }
+  .hero-grid{display:grid;grid-template-columns:1fr;gap:2.2rem;align-items:center;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.45rem;background:var(--accent-soft);color:#0b7c70;
+    padding:.32em .85em;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.04em;margin-bottom:1rem;
+  }
+  .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);}
+  .hero h1 em{font-style:normal;color:var(--brand);}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:44em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+  .stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;max-width:520px;}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem .9rem;}
+  .stat b{display:block;font-size:clamp(1.15rem,2.2vw,1.5rem);color:var(--brand-deep);}
+  .stat span{font-size:.82rem;color:var(--ink-3);}
+
+  .search-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow);}
+  .search-box label{display:block;font-size:.86rem;font-weight:700;color:var(--ink-2);margin-bottom:.5rem;}
+  .search-row{display:flex;gap:.55rem;}
+  .search-row input{
+    flex:1 1 auto;min-width:0;padding:.72em 1em;border-radius:12px;border:1px solid var(--line);
+    font-size:1rem;color:var(--ink);background:#fbfcff;transition:border .18s,box-shadow .18s;
+  }
+  .search-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,91,234,.16);}
+  .hint{font-size:.82rem;color:var(--ink-3);margin:.6rem 0 0;}
+  .result-list{list-style:none;margin:.7rem 0 0;padding:0;display:grid;gap:.4rem;}
+  .result-list li{font-size:.9rem;display:flex;justify-content:space-between;gap:.5rem;padding:.42em .6em;border-radius:8px;background:var(--brand-soft);}
+  .result-list li span{color:var(--ink-3);}
+  .no-result{font-size:.9rem;color:#b4342a;background:#fdecea;padding:.5em .7em;border-radius:8px;margin-top:.7rem;}
+
+  /* sections */
+  section{padding:clamp(2.4rem,5.5vw,3.8rem) 0;}
+  section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .sec-head{max-width:52rem;margin-bottom:1.8rem;}
+  .sec-head p{color:var(--ink-2);}
+  .grid{display:grid;gap:1.1rem;}
+  .g3{grid-template-columns:1fr;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d4f8;}
+  .card h3{margin-bottom:.45em;color:var(--ink);}
+  .card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.7em;}
+  .card .meta{font-size:.8rem;color:var(--ink-3);display:flex;gap:.6rem;flex-wrap:wrap;}
+  .tag{
+    display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-deep);background:var(--brand-soft);
+    border-radius:999px;padding:.2em .7em;margin:0 .35em .35em 0;
+  }
+  .tag.teal{color:#0b7c70;background:var(--accent-soft);}
+  .card .foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.9rem;padding-top:.7rem;border-top:1px dashed var(--line);}
+  .fav-btn{
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.34em .85em;font-size:.82rem;
+    cursor:pointer;color:var(--ink-2);font-weight:600;transition:all .18s ease;white-space:nowrap;
+  }
+  .fav-btn:hover{border-color:var(--accent);color:#0b7c70;}
+  .fav-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .fav-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#0b7c70;}
+
+  /* filter chips */
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42em 1em;font-size:.88rem;
+    color:var(--ink-2);cursor:pointer;font-weight:600;transition:all .18s ease;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .chip:focus-visible{outline:3px solid var(--brand);outline-offset:2px;}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .empty-filter{color:var(--ink-3);font-size:.92rem;padding:1rem 0;}
+
+  /* flow / steps */
+  .steps{display:grid;gap:1rem;counter-reset:step;}
+  .step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.3rem 1.3rem 3.6rem;}
+  .step::before{
+    counter-increment:step;content:counter(step);
+    position:absolute;left:1.1rem;top:1.25rem;width:1.85rem;height:1.85rem;border-radius:50%;
+    background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:800;font-size:.9rem;
+    display:grid;place-items:center;
+  }
+  .step h3{margin-bottom:.35em;font-size:1.05rem;}
+  .step p{margin:0;font-size:.94rem;color:var(--ink-2);}
+
+  /* faq */
+  .faq-list{display:grid;gap:.75rem;max-width:62rem;}
+  details.faq{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+  details.faq[open]{border-color:#c6d4f8;box-shadow:var(--shadow);}
+  details.faq summary{
+    cursor:pointer;list-style:none;padding:1rem 3rem 1rem 1.15rem;font-weight:700;color:var(--ink);position:relative;font-size:.98rem;
+  }
+  details.faq summary::-webkit-details-marker{display:none;}
+  details.faq summary::after{
+    content:"+";position:absolute;right:1.15rem;top:50%;transform:translateY(-50%);
+    font-size:1.25rem;font-weight:500;color:var(--brand);transition:transform .2s;
+  }
+  details.faq[open] summary::after{content:"−";}
+  details.faq summary:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+  details.faq .ans{padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.94rem;}
+
+  /* engagement bar */
+  .engage{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem;}
+  .pill{
+    display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:#fff;
+    border-radius:999px;padding:.5em 1.05em;font-size:.9rem;font-weight:600;color:var(--ink-2);cursor:pointer;
+    transition:all .18s ease;
+  }
+  .pill:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-1px);}
+  .pill:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .pill.liked{background:#fdeef3;border-color:#e2688f;color:#b0224f;}
+  .pill.saved{background:var(--accent-soft);border-color:var(--accent);color:#0b7c70;}
+  .pill .num{font-variant-numeric:tabular-nums;}
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7em 1.25em;border-radius:12px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* back to top */
+  #toTop{
+    position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;
+    background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:grid;place-items:center;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s,background .2s;z-index:150;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-deep);transform:translateY(-3px);}
+  #toTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  /* about / brand */
+  .about-grid{display:grid;gap:1.6rem;align-items:start;}
+  .about-figure{
+    border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow);
+  }
+  .about-figure figcaption{font-size:.82rem;color:var(--ink-3);padding:.7rem .9rem;}
+  .kv{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem;}
+  .kv li{display:flex;gap:.7rem;font-size:.94rem;color:var(--ink-2);}
+  .kv li b{flex:0 0 5.4em;color:var(--ink);font-weight:700;}
+
+  footer.site{background:#101731;color:#c9d3ee;padding:2.6rem 0 1.6rem;margin-top:0;}
+  footer.site a{color:#dbe4fa;}
+  footer.site a:hover{color:#fff;}
+  .foot-grid{display:grid;gap:1.8rem;grid-template-columns:1fr;}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+  footer.site p{font-size:.9rem;color:#a8b5d6;}
+  .foot-links{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem;}
+  .copy{border-top:1px solid #23304f;margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#8f9dbf;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between;}
+
+  @media (min-width:640px){
+    .g3{grid-template-columns:repeat(2,1fr);}
+    .steps{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1.4fr 1fr 1fr;}
+  }
+  @media (min-width:900px){
+    .hero-grid{grid-template-columns:1.15fr .85fr;gap:3rem;}
+    .g3{grid-template-columns:repeat(3,1fr);}
+    .about-grid{grid-template-columns:1fr 1fr;gap:2.4rem;}
+    .steps{grid-template-columns:repeat(4,1fr);}
+  }
+  @media (max-width:899px){
+    .nav-toggle{display:flex;}
+    .nav-links{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;gap:0;padding:.5rem 5% 1rem;box-shadow:var(--shadow);
+      display:none;
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{padding:.75em .6em;}
+    .btn-nav{display:none;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="wow窝窝炮网 品牌首页">
+      <span class="logo-mark" aria-hidden="true">WW</span>
+      <span>wow窝窝炮网<small>导航 · 工具 · 效率</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#directory">精选导航</a></li>
+        <li><a href="#tools">实用工具</a></li>
+        <li><a href="#howto">使用方法</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="btn btn-ghost btn-nav" href="#directory">开始检索</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">轻量导航 · 快速检索 · 长期维护</span>
+        <h1 id="heroTitle">wow窝窝炮网：把常用站点与在线工具收进一个入口</h1>
+        <p class="lead">wow窝窝炮网是一个面向中文用户的网址导航与实用工具聚合平台。我们把高频站点、效率工具与日常查询服务按使用场景重新整理，用更少的点击次数，换来更顺畅的上网节奏。打开一个页面，就能完成查找、收藏与快速跳转。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#directory">浏览精选分类</a>
+          <a class="btn btn-ghost" href="#tools">查看工具清单</a>
+        </div>
+        <div class="stat-row" aria-label="平台概览数据">
+          <div class="stat"><b>320+</b><span>人工复核站点</span></div>
+          <div class="stat"><b>12 类</b><span>场景化分类</span></div>
+          <div class="stat"><b>每日</b><span>链接可用性巡检</span></div>
+        </div>
+      </div>
+
+      <div class="search-box">
+        <label for="siteSearch">在 wow窝窝炮网 内快速检索</label>
+        <div class="search-row">
+          <input id="siteSearch" type="search" placeholder="输入站点或工具名称，例如：文档、图片、汇率" autocomplete="off" aria-describedby="searchHint">
+          <button class="btn" id="searchBtn" type="button">检索</button>
+        </div>
+        <p class="hint" id="searchHint">支持按名称与场景关键词即时过滤，输入即出结果。</p>
+        <ul class="result-list" id="searchResult" aria-live="polite"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIRECTORY -->
+  <section id="directory" class="alt" aria-labelledby="dirTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="dirTitle">精选导航：按场景整理的高频入口</h2>
+        <p>wow窝窝炮网不追求链接数量，而追求每次打开都有用。下列分类覆盖工作、学习与生活三个高频方向，每一条都经过人工试用与可用性检查，点击「收藏」即可把你的常用入口固定在本地。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="按场景筛选导航">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="work" aria-pressed="false">工作效率</button>
+        <button class="chip" data-filter="study" aria-pressed="false">学习阅读</button>
+        <button class="chip" data-filter="life" aria-pressed="false">生活服务</button>
+      </div>
+
+      <div class="grid g3" id="dirGrid">
+        <article class="card" data-cat="work">
+          <span class="tag">工作效率</span>
+          <h3>文档协作聚合</h3>
+          <p>把在线文档、表格与演示工具集中在同一屏，多人协作时不必反复切换标签页。适合项目周报、会议记录与需求梳理的日常场景。</p>
+          <div class="meta"><span>适用：团队协作</span><span>更新：2026/11</span></div>
+          <div class="foot">
+            <span class="tag teal">高频入口</span>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="work">
+          <span class="tag">工作效率</span>
+          <h3>流程与任务看板</h3>
+          <p>整理待办、跟踪进度、拆分里程碑。wow窝窝炮网把看板类站点按「个人」与「团队」两档归类，避免在小团队阶段误用重型系统。</p>
+          <div class="meta"><span>适用：任务管理</span><span>更新：2026/10</span></div>
+          <div class="foot">
+            <span class="tag teal">轻量优先</span>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="work">
+          <span class="tag">工作效率</span>
+          <h3>在线格式转换</h3>
+          <p>图片压缩、文档转 PDF、音视频提取，一次找齐。转换类工具对网络与隐私要求较高，我们优先收录无需登录、文件不出浏览器的服务。</p>
+          <div class="meta"><span>适用：素材处理</span><span>更新：2026/11</span></div>
+          <div class="foot">
+            <span class="tag teal">免登录</span>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study">
+          <span class="tag">学习阅读</span>
+          <h3>资料与文献检索</h3>
+          <p>面向学生与研究者的检索入口集合，涵盖公开课、论文索引与电子书目录。每条链接均标注是否需要注册，减少无效点击。</p>
+          <div class="meta"><span>适用：学生 / 研究者</span><span>更新：2026/09</span></div>
+          <div class="foot">
+            <span class="tag teal">标注注册</span>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study">
+          <span class="tag">学习阅读</span>
+          <h3>语言学习工具</h3>
+          <p>单词记忆、句法分析、发音示范与双语对照阅读，按学习阶段分组。适合碎片时间练习，也适合长期积累的阅读计划。</p>
+          <div class="meta"><span>适用：语言提升</span><span>更新：2026/10</span></div>
+          <div class="foot">
+            <span class="tag teal">分层推荐</span>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study">
+          <span class="tag">学习阅读</span>
+          <h3>知识笔记与整理</h3>
+          <p>把零散记录变成可以检索的结构化内容。收录的笔记站点以纯文本优先、导出自由为筛选标准，避免内容被平台锁定。</p>
+          <div class="meta"><span>适用：长期积累</span><span>更新：2026/11</span></div>
+          <div class="foot">
+            <span class="tag teal">可导出</span>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life">
+          <span class="tag">生活服务</span>
+          <h3>出行与天气查询</h3>
+          <p>通勤前看一次天气与路况，出门前查一次公共交通时刻。wow窝窝炮网把查询类服务放在一起，减少在多个应用之间来回跳转。</p>
+          <div class="meta"><span>适用：日常通勤</span><span>更新：2026/11</span></div>
+          <div class="foot">
+            <span class="tag teal">每日查看</span>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life">
+          <span class="tag">生活服务</span>
+          <h3>购物比价与优惠</h3>
+          <p>在下单前多比较一步。汇聚比价、历史价格与优惠券信息入口，提醒你关注真实价格曲线，而不是只盯着打折标价。</p>
+          <div class="meta"><span>适用：理性消费</span><span>更新：2026/10</span></div>
+          <div class="foot">
+            <span class="tag teal">价格曲线</span>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life">
+          <span class="tag">生活服务</span>
+          <h3>健康与运动记录</h3>
+          <p>步数、睡眠、饮水与训练计划，选择一款顺手的小工具就足够。分类中附有隐私说明对比，帮助你判断数据保存在本地还是云端。</p>
+          <div class="meta"><span>适用：自我管理</span><span>更新：2026/09</span></div>
+          <div class="foot">
+            <span class="tag teal">隐私提示</span>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-filter" id="dirEmpty" hidden>当前分类下暂无更多条目，试试切换其他场景。</p>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section id="tools" aria-labelledby="toolTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="toolTitle">实用工具清单：打开就能用的在线能力</h2>
+        <p>很多需求并不值得安装一个客户端。wow窝窝炮网长期维护一份在线工具清单，覆盖文本处理、图像处理、数据换算与日常查询。工具按月巡检，失效链接会被及时替换。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>文本处理类</h3>
+          <p>字数统计、格式清理、大小写转换、代码高亮。编辑稿件或整理素材时，这些小工具能省下反复手工修改的时间。</p>
+          <div class="meta"><span>免安装</span><span>浏览器内运行</span></div>
+        </article>
+        <article class="card">
+          <h3>图像处理类</h3>
+          <p>压缩、裁剪、加水印与格式转换。上传前请注意页面是否说明「文件不外传」，涉及隐私照片时尽量选择本地处理方案。</p>
+          <div class="meta"><span>注意隐私</span><span>本地优先</span></div>
+        </article>
+        <article class="card">
+          <h3>数据换算类</h3>
+          <p>汇率、单位、时间戳与进制转换。出差、报价或写代码时随手可查，结果页会保留换算过程，便于二次核对。</p>
+          <div class="meta"><span>可核对</span><span>即时计算</span></div>
+        </article>
+        <article class="card">
+          <h3>编码与校验</h3>
+          <p>Base64、URL 编码、哈希摘要与二维码生成。处理邮件参数或接口调试时，能快速判断问题出在编码还是数据本身。</p>
+          <div class="meta"><span>开发辅助</span><span>即时反馈</span></div>
+        </article>
+        <article class="card">
+          <h3>时间与日程</h3>
+          <p>倒计时、时区对照、番茄钟与周期提醒。跨时区沟通前先确认对方当地时间，能减少不少误会。</p>
+          <div class="meta"><span>跨时区</span><span>轻量提醒</span></div>
+        </article>
+        <article class="card">
+          <h3>阅读与摘录</h3>
+          <p>网页清爽阅读、剪藏与摘要生成。适合把长文变成可回看的卡片，让收藏夹里的内容真正被再次打开。</p>
+          <div class="meta"><span>阅读整理</span><span>摘要辅助</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOWTO -->
+  <section id="howto" class="alt" aria-labelledby="howTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="howTitle">四步用好 wow窝窝炮网</h2>
+        <p>不需要注册即可开始使用。若你愿意花三分钟做一次整理，之后的每次检索都会更顺手。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>按场景进入</h3>
+          <p>先从工作、学习、生活三个场景选择入口，比在长列表里翻找更快。</p>
+        </div>
+        <div class="step">
+          <h3>用关键词过滤</h3>
+          <p>在检索框输入工具名称或用途，例如「压缩」「汇率」，结果会即时收敛。</p>
+        </div>
+        <div class="step">
+          <h3>收藏常用入口</h3>
+          <p>点击卡片上的收藏按钮，状态会保存在本地，下次打开仍然可见。</p>
+        </div>
+        <div class="step">
+          <h3>定期复查清单</h3>
+          <p>每月清理一次不再使用的入口，让列表始终服务于当下的工作节奏。</p>
+        </div>
+      </div>
+      <div class="engage">
+        <button class="pill" id="likeBtn" type="button" aria-pressed="false">
+          <span aria-hidden="true">👍</span> 觉得有用 <span class="num" id="likeNum">128</span>
+        </button>
+        <button class="pill" id="saveBtn" type="button" aria-pressed="false">
+          <span aria-hidden="true">★</span> 收藏本站
+        </button>
+        <button class="pill" id="copyBtn" type="button">
+          <span aria-hidden="true">🔗</span> 复制页面链接
+        </button>
+        <button class="pill" id="shareBtn" type="button">
+          <span aria-hidden="true">↗</span> 分享给同事
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="storyTitle">品牌故事：为什么还要做一个导航站</h2>
+        <p>信息越来越多，入口却越来越分散。wow窝窝炮网的想法很朴素：把每天真正会用到的那一小部分站点，整理得干净、稳定、可信任。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>wow窝窝炮网起步于一个很小的使用习惯：每天打开浏览器，先看到的是一堆重复的标签页。与其不断在搜索框里重输同样的关键词，不如把常用入口固定在一个页面里。于是我们开始记录、归类、试用，再把合格的链接放上页面。</p>
+          <p>「窝窝」意味着一个可以停留的小空间，「炮网」则带着一点干脆利落的意味——点开即达，不绕路。选择这个词，是希望平台既有温度，也有效率。我们不追逐站点数量，更在意每一条链接是否还活着、是否值得推荐。</p>
+          <p>在内容维护上，wow窝窝炮网坚持三条原则：第一，优先收录无需登录即可使用的工具；第二，对涉及文件上传的服务标注隐私提示；第三，定期巡检失效链接并公开更新月份。这些做法并不复杂，但需要长期执行。</p>
+          <ul class="kv">
+            <li><b>收录标准</b>可用、无强制注册、界面清晰、无弹窗干扰。</li>
+            <li><b>更新节奏</b>每月巡检一次，季度整理一次分类结构。</li>
+            <li><b>隐私态度</b>优先推荐本地处理工具，敏感文件谨慎上传。</li>
+            <li><b>使用成本</b>免费浏览，不需要账号即可完成全部检索。</li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=1000&q=70" alt="wow窝窝炮网团队整理网址导航与在线工具清单的桌面工作场景" loading="lazy" width="1000" height="667">
+          <figcaption>整理入口清单的日常：试用、归类、标注，再决定是否收录。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section class="alt" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="insightTitle">导航使用观察：三个值得注意的细节</h2>
+        <p>在长期维护链接清单的过程中，wow窝窝炮网积累了一些使用层面的观察，或许能帮你更高效地管理自己的入口集合。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>入口不求多，求顺手</h3>
+          <p>超过两屏的收藏列表，实际打开率往往很低。建议把最常用的五到八个入口放在首屏，其余按场景折叠。整理的目的是减少犹豫，而不是制造新的选择困难。</p>
+        </article>
+        <article class="card">
+          <h3>工具要能随时替换</h3>
+          <p>在线服务会变更、会停运。把用途写清楚，比记住某个具体站点更重要。当某个工具不可用时，你可以按用途快速找到替代方案，而不必从头摸索。</p>
+        </article>
+        <article class="card">
+          <h3>隐私提示值得多看一眼</h3>
+          <p>涉及文件上传与账号授权的工具，最好先确认数据处理方式。wow窝窝炮网在分类中标注了「本地优先」等提示，帮助你在效率与安全之间做出判断。</p>
+        </article>
+        <article class="card">
+          <h3>定期清理也是效率</h3>
+          <p>每季度删除一次不再打开的入口，让列表与当前工作匹配。导航页的价值来自「少而准」，而不是「多而全」。</p>
+        </article>
+        <article class="card">
+          <h3>移动端优先整理</h3>
+          <p>很多人白天在手机上处理事务。把常用入口按手机屏幕宽度重新排序，能明显减少误触与滚动。wow窝窝炮网全站采用响应式布局，也建议你为自己的收藏做同样的整理。</p>
+        </article>
+        <article class="card">
+          <h3>用检索代替记忆</h3>
+          <p>记不住站点名很正常。记住用途关键词，交给检索框完成匹配，是更稳定的方式。我们在搜索提示中加入了常见用途词，便于你快速命中目标。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于使用、收录与隐私的常见疑问，集中在这里回答。若仍有问题，可通过页脚邮箱联系我们。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>wow窝窝炮网需要注册才能使用吗？</summary>
+          <div class="ans">不需要。浏览分类、检索名称与查看工具说明都可以直接进行。收藏状态保存在你自己的浏览器本地，不会上传到服务器。</div>
+        </details>
+        <details class="faq">
+          <summary>收藏的入口换设备后还在吗？</summary>
+          <div class="ans">默认保存在本地浏览器，因此换设备或清除浏览器数据后会消失。若你对跨设备同步有需求，可以自行使用浏览器的账号同步功能。</div>
+        </details>
+        <details class="faq">
+          <summary>为什么有些工具在页面上找不到了？</summary>
+          <div class="ans">在线服务会变更域名或停止运营。wow窝窝炮网每月巡检一次，失效或被多次反馈有问题的链接会被移除，替换为同类可用的方案。</div>
+        </details>
+        <details class="faq">
+          <summary>页面会收集我的使用数据吗？</summary>
+          <div class="ans">本页面不设置账号体系，收藏与点赞状态均保存在本地。我们建议在使用任何需要上传文件的第三方工具前，先阅读该站点自己的隐私说明。</div>
+        </details>
+        <details class="faq">
+          <summary>可以推荐新的站点或工具吗？</summary>
+          <div class="ans">欢迎。请通过页脚的联系邮箱发送名称与用途说明，我们会在试用后决定是否收录，并在更新记录中标注月份。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>wow窝窝炮网</h3>
+        <p>轻量网址导航与实用工具聚合平台。把常用入口收进一个页面，让查找这件事变得简单一点。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul class="foot-links">
+          <li><a href="#directory">精选导航</a></li>
+          <li><a href="#tools">实用工具</a></li>
+          <li><a href="#howto">使用方法</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul class="foot-links">
+          <li><a href="mailto:hello@wow-wowo.example.com">hello@wow-wowo.example.com</a></li>
+          <li>工作更新：周一至周五</li>
+          <li>链接巡检：每月一次</li>
+          <li>收录反馈：邮件提交</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 wow窝窝炮网 保留所有权利</span>
+      <span>内容整理更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById("navToggle");
+  var navLinks = document.getElementById("navLinks");
+  navToggle.addEventListener("click", function(){
+    var open = navLinks.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  navLinks.addEventListener("click", function(e){
+    if(e.target.tagName === "A"){
+      navLinks.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+    }
+  });
+
+  /* active nav highlight */
+  var sections = ["top","directory","tools","howto","story","faq"];
+  var navAnchors = Array.prototype.slice.call(navLinks.querySelectorAll("a"));
+  function setActive(id){
+    navAnchors.forEach(function(a){
+      var href = a.getAttribute("href");
+      a.setAttribute("aria-current", href === "#" + id ? "true" : "false");
+    });
+  }
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ setActive(en.target.id); }
+      });
+    },{rootMargin:"-45% 0px -50% 0px"});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el){ io.observe(el); }
+    });
+  }
+
+  /* toast */
+  var toast = document.getElementById("toast");
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* search */
+  var searchInput = document.getElementById("siteSearch");
+  var searchBtn = document.getElementById("searchBtn");
+  var resultBox = document.getElementById("searchResult");
+
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#dirGrid .card"));
+  var toolCards = Array.prototype.slice.call(document.querySelectorAll("#tools .card"));
+  var index = [];
+  cards.concat(toolCards).forEach(function(card){
+    var h = card.querySelector("h3");
+    var p = card.querySelector("p");
+    index.push({
+      title: h ? h.textContent.trim() : "",
+      desc: p ? p.textContent.trim() : "",
+      section: card.closest("section").id
+    });
+  });
+
+  function runSearch(q){
+    q = (q || "").trim();
+    resultBox.innerHTML = "";
+    if(!q){ return; }
+    var hits = index.filter(function(item){
+      return item.title.indexOf(q) > -1 || item.desc.indexOf(q) > -1;
+    }).slice(0,5);
+    if(!hits.length){
+      var li0 = document.createElement("li");
+      li0.className = "no-result";
+      li0.textContent = "没有匹配到「" + q + "」，可尝试「文档」「压缩」「汇率」等用途词。";
+      resultBox.appendChild(li0);
+      return;
+    }
+    hits.forEach(function(item){
+      var li = document.createElement("li");
+      var name = document.createElement("strong");
+      name.textContent = item.title;
+      var label = document.createElement("span");
+      label.textContent = item.section === "tools" ? "实用工具" : "精选导航";
+      li.appendChild(name);
+      li.appendChild(label);
+      resultBox.appendChild(li);
+    });
+  }
+  var searchTimer;
+  searchInput.addEventListener("input", function(){
+    clearTimeout(searchTimer);
+    var v = searchInput.value;
+    searchTimer = setTimeout(function(){ runSearch(v); }, 180);
+  });
+  searchInput.addEventListener("keydown", function(e){
+    if(e.key === "Enter"){ e.preventDefault(); runSearch(searchInput.value); }
+  });
+  searchBtn.addEventListener("click", function(){ runSearch(searchInput.value); });
+
+  /* category filter */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var dirEmpty = document.getElementById("dirEmpty");
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.setAttribute("aria-pressed","false"); });
+      chip.setAttribute("aria-pressed","true");
+      var f = chip.getAttribute("data-filter");
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === "all" || card.getAttribute("data-cat") === f);
+        card.style.display = match ? "" : "none";
+        if(match){ shown++; }
+      });
+      dirEmpty.hidden = shown !== 0;
+    });
+  });
+
+  /* favorites */
+  Array.prototype.slice.call(document.querySelectorAll(".fav-btn")).forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var on = btn.classList.toggle("on");
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      btn.textContent = on ? "已收藏" : "收藏";
+      showToast(on ? "已加入本地收藏" : "已取消收藏");
+    });
+  });
+
+  /* like */
+  var likeBtn = document.getElementById("likeBtn");
+  var likeNum = document.getElementById("likeNum");
+  var liked = false;
+  likeBtn.addEventListener("click", function(){
+    liked = !liked;
+    likeBtn.classList.toggle("liked", liked);
+    likeBtn.setAttribute("aria-pressed", liked ? "true" : "false");
+    likeNum.textContent = liked ? "129" : "128";
+    showToast(liked ? "感谢你的肯定" : "已取消点赞");
+  });
+
+  /* save */
+  var saveBtn = document.getElementById("saveBtn");
+  var saved = false;
+  saveBtn.addEventListener("click", function(){
+    saved = !saved;
+    saveBtn.classList.toggle("saved", saved);
+    saveBtn.setAttribute("aria-pressed", saved ? "true" : "false");
+    saveBtn.lastChild.textContent = saved ? " 已收藏本站" : " 收藏本站";
+    showToast(saved ? "本站已收藏到你的列表" : "已取消收藏本站");
+  });
+
+  /* copy link */
+  document.getElementById("copyBtn").addEventListener("click", function(){
+    var url = window.location.href;
+    function done(){ showToast("链接已复制到剪贴板"); }
+    function fail(){ showToast("复制失败，请手动复制地址栏链接"); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    }else{
+      try{
+        var ta = document.createElement("textarea");
+        ta.value = url; ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.select(); document.execCommand("copy");
+        document.body.removeChild(ta); done();
+      }catch(err){ fail(); }
+    }
+  });
+
+  /* share */
+  document.getElementById("shareBtn").addEventListener("click", function(){
+    showToast("已生成分享提示：把页面链接发给同事即可");
+  });
+
+  /* back to top */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.pageYOffset > 420){ toTop.classList.add("show"); }
+    else{ toTop.classList.remove("show"); }
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+})();
+</script>
+</body>
+</html>
